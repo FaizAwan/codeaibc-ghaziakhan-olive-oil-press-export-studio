@@ -1,2 +1,5 @@
-# codeaibc-ghaziakhan-olive-oil-press-export-studio
-olive-oil-press-export-studio by Ghazia Khan
+# olive-oil-press-export-studio
+
+Built by **Ghazia Khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/ghaziakhan/olive-oil-press-export-studio/
